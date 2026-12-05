@@ -38,7 +38,8 @@ type (
 		MerchantID        string  `json:"merchant_id,omitempty"`
 		MerchantNetworkID string  `json:"merchant_network_id,omitempty"`
 		QrEmvcoImage      string  `json:"qr_emvco_image,omitempty"`
-		NetworkStatus     string `json:"network_status,omitempty"`
+		NetworkStatus     string  `json:"network_status,omitempty"`
+		IsRTOL            bool    `json:"is_rtol,omitempty"`
 	}
 
 	CallbackTransaction struct {
@@ -78,6 +79,7 @@ type (
 		BuyerFullname     string `json:"buyer_fullname,omitempty"`
 		MerchantLocation  string `json:"merchant_location,omitempty"`
 		NetworkStatus     string `json:"network_status,omitempty"`
+		IsRTOL            bool   `json:"is_rtol,omitempty"`
 	}
 
 	TransactionInfo struct {
