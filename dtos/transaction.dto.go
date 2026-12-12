@@ -35,6 +35,7 @@ type (
 		AddressName       string  `json:"address_name,omitempty"`
 		RequestData       any     `json:"request_data,omitempty"`
 		FeeType           string  `json:"fee_type,omitempty"`
+		MerchantName      string  `json:"merchant_name,omitempty"`
 		MerchantID        string  `json:"merchant_id,omitempty"`
 		MerchantNetworkID string  `json:"merchant_network_id,omitempty"`
 		QrEmvcoImage      string  `json:"qr_emvco_image,omitempty"`
